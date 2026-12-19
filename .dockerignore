@@ -1,0 +1,5 @@
+.git
+pc_cluster/ellipsoidal_clustering/build
+pc_cluster/ellipsoidal_clustering/third_party
+closeset_PS_labels
+output
